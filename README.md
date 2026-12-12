@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Alvaro Burgos
 
-Software Engineer with 3 years of experience working for Oracle and SDG Group with tech stacks like Java, Python, JavaScript, using frameworks like Springboot, FastAPI, or LangChain, and Cloud environments like OCI, AWS and Azure. My work includes building RAG solutions for enterprise platforms serving 16K+ users, developing AI systems handling 10K daily inquiries and creating, designing and testing software solutions for companies in the Fortune 500
+Software Engineer with 3+ years of experience working for Oracle and SDG Group with tech stacks like Java, Python, JavaScript, using frameworks like Springboot, FastAPI, or LangChain, and Cloud environments like OCI, AWS and Azure. My work includes building RAG solutions for enterprise platforms serving 16K+ users, developing AI systems handling 10K daily inquiries and creating, designing and testing software solutions for companies in the Fortune 500
 
 ## 🚀 About Me
 - 🔭 I'm currently working at **Oracle** as a developer
